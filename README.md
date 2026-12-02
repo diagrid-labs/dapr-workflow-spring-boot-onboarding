@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> Use [dapr-workflow-spring-boot-4-onboarding](https://github.com/diagrid-labs/dapr-workflow-spring-boot-4-onboarding) instead.
+
 # Dapr Workflow onboarding for Spring Boot
 
 Onboarding example showing how to build a Dapr Workflow application with Spring Boot and the Dapr Java SDK Spring Boot starter. It targets Java developers learning Dapr Workflows and is intended to be used alongside Dapr University or a Dapr Workshop lesson.
